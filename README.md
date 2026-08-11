@@ -50,13 +50,13 @@ The project is designed for cybersecurity education, experimentation, and hackat
                                ▼
                     ┌─────────────────────┐
                     │    Tarpit Engine    │
-                    │ Observe & Distract  │
+                    │  Observe & Distract │
                     └──────────┬──────────┘
                                │
                     ┌──────────┴──────────┐
                     ▼                     ▼
           ┌─────────────────┐   ┌─────────────────┐
-          │ Attack Events   │   │ Session Metrics │
+          │  Attack Events  │   │ Session Metrics │
           └────────┬────────┘   └────────┬────────┘
                    │                     │
                    └──────────┬──────────┘
@@ -93,7 +93,7 @@ The project is designed for cybersecurity education, experimentation, and hackat
 
 The tarpit component creates a controlled environment designed to keep simulated attacker activity engaged with **fake assets** rather than real resources.
 
-It can be used to demonstrate:
+It demonstrates:
 
 * Fake credentials
 * Decoy files
@@ -135,11 +135,8 @@ opaque-deception-system/
 │   └── Deception / tarpit backend
 │
 ├── index.html
-│
 ├── package.json
-│
 ├── vite.config.js
-│
 └── README.md
 ```
 
@@ -149,7 +146,7 @@ opaque-deception-system/
 
 Opaque includes a **safe mock attacker** for demonstration purposes.
 
-The simulated workflow can represent a simplified attack path:
+The simulated workflow represents a simplified attack path:
 
 ```text
 Reconnaissance
@@ -179,9 +176,7 @@ No real credentials or real-world targets are required.
 
 ## Security Metrics
 
-Opaque is designed around the idea that deception can provide defenders with additional telemetry about an interaction.
-
-Example metrics include:
+Opaque explores how deception can provide defenders with additional telemetry during an interaction.
 
 | Metric                  | Purpose                                          |
 | ----------------------- | ------------------------------------------------ |
@@ -189,7 +184,7 @@ Example metrics include:
 | **Attack Sessions**     | Currently tracked simulated sessions             |
 | **Generated Data**      | Data generated inside the controlled environment |
 | **Attacker Time**       | Estimated time spent interacting with decoys     |
-| **Deception Score**     | Overall simulated deception effectiveness        |
+| **Deception Score**     | Simulated measure of deception effectiveness     |
 | **Kill Chain Timeline** | Sequence of observed attack events               |
 
 > Metrics are intended for controlled demonstrations and should not be interpreted as production-grade security measurements.
@@ -200,32 +195,21 @@ Example metrics include:
 
 ### Frontend
 
-* React
-* Vite
-* JavaScript
+`React` · `Vite` · `JavaScript`
 
-### Backend / Simulation
+### Backend & Simulation
 
-* Python
-* Tarpit engine
-* Mock attack simulation
+`Python` · `Tarpit Engine` · `Mock Attack Simulation`
 
 ### Security Concepts
 
-* Cyber deception
-* Decoy assets
-* Tarpits
-* Incident monitoring
-* Attack telemetry
-* Controlled attack simulation
+`Cyber Deception` · `Decoy Assets` · `Tarpits` · `Incident Monitoring` · `Attack Telemetry`
 
 ---
 
 ## Getting Started
 
 ### Requirements
-
-Make sure you have:
 
 * Node.js
 * npm
@@ -239,7 +223,7 @@ git clone https://github.com/Cran7ax/opaque-deception-system.git
 cd opaque-deception-system
 ```
 
-### Install frontend dependencies
+### Install dependencies
 
 ```bash
 npm install
@@ -251,7 +235,7 @@ npm install
 npm run dev
 ```
 
-### Start the simulation backend
+### Start the backend
 
 In another terminal:
 
@@ -265,13 +249,13 @@ python tarpit_server.py
 python mock_stealer.py
 ```
 
-> The exact execution flow may change as the project evolves.
+> The execution flow may change as the project evolves.
 
 ---
 
 ## Screenshots
 
-> Screenshots and demonstrations will be added as the dashboard evolves.
+Screenshots and demonstrations will be added as the dashboard evolves.
 
 Recommended showcase captures:
 
@@ -360,11 +344,9 @@ This project is licensed under the **MIT License**.
 
 <div align="center">
 
-**Opaque**
+### Opaque
 
 *Turning attacker attention into defensive telemetry.*
-
-<br>
 
 Built by **[Dev Parmar](https://github.com/Cran7ax)**
 
