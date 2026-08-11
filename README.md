@@ -6,7 +6,7 @@
 
 **Detect. Observe. Distract.**
 
-A cybersecurity research and educational platform that uses **deception assets, simulated attack activity, and real-time visualization** to demonstrate how defenders can detect and study malicious behavior.
+A cybersecurity research and educational platform using **deception assets, simulated attack activity, and real-time visualization** to demonstrate how defenders can detect, observe, and study malicious behavior.
 
 <br>
 
@@ -14,7 +14,6 @@ A cybersecurity research and educational platform that uses **deception assets, 
 [![React](https://img.shields.io/badge/React-111111?style=flat-square\&logo=react\&logoColor=white)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-111111?style=flat-square\&logo=vite\&logoColor=white)](https://vite.dev/)
 [![Cybersecurity](https://img.shields.io/badge/Cybersecurity-111111?style=flat-square\&logo=hackthebox\&logoColor=white)](https://github.com/Cran7ax/opaque-deception-system)
-[![License](https://img.shields.io/badge/License-MIT-111111?style=flat-square)](#license)
 
 </div>
 
@@ -22,15 +21,15 @@ A cybersecurity research and educational platform that uses **deception assets, 
 
 ## Overview
 
-Traditional security systems often focus on **blocking or detecting** an attacker.
+Traditional security systems focus heavily on **blocking and detecting** attackers.
 
-Opaque explores another approach:
+Opaque explores a different defensive approach:
 
-> **Give the attacker something believable to interact with, observe what happens, and make the interaction costly and time-consuming.**
+> **Give an attacker something believable to interact with, observe the interaction, and turn that activity into useful defensive telemetry.**
 
 Opaque creates a controlled environment containing **decoy credentials, fake assets, simulated attacker activity, and a monitoring dashboard**.
 
-The project is designed for cybersecurity education, experimentation, and hackathon demonstrations.
+The project is built for cybersecurity education, experimentation, research, and hackathon demonstrations.
 
 ---
 
@@ -38,7 +37,7 @@ The project is designed for cybersecurity education, experimentation, and hackat
 
 ```text
                     ┌─────────────────────┐
-                    │   Simulated Attacker │
+                    │   Simulated Attacker│
                     └──────────┬──────────┘
                                │
                                ▼
@@ -84,7 +83,7 @@ The project is designed for cybersecurity education, experimentation, and hackat
 ### 📡 Incident Monitoring
 
 * Attack event visualization
-* Live activity timeline
+* Activity timeline
 * Active session tracking
 * Session summaries
 * Security event metrics
@@ -103,7 +102,7 @@ It demonstrates:
 
 ### 📊 Security Dashboard
 
-The frontend provides a centralized view of simulated attack activity, including:
+The React dashboard provides a centralized view of simulated activity, including:
 
 * Active sessions
 * Attack events
@@ -114,13 +113,13 @@ The frontend provides a centralized view of simulated attack activity, including
 
 ---
 
-## Project Architecture
+## Architecture
 
 ```text
 opaque-deception-system/
 │
 ├── decoys/
-│   └── Fake / simulated deception assets
+│   └── Simulated deception assets
 │
 ├── App.jsx
 │   └── Dashboard interface
@@ -132,7 +131,7 @@ opaque-deception-system/
 │   └── Safe simulated attacker
 │
 ├── tarpit_server.py
-│   └── Deception / tarpit backend
+│   └── Tarpit / deception backend
 │
 ├── index.html
 ├── package.json
@@ -144,9 +143,9 @@ opaque-deception-system/
 
 ## Attack Simulation
 
-Opaque includes a **safe mock attacker** for demonstration purposes.
+Opaque includes a **safe mock attacker** for controlled demonstrations.
 
-The simulated workflow represents a simplified attack path:
+The simulated workflow follows a simplified attack path:
 
 ```text
 Reconnaissance
@@ -176,18 +175,18 @@ No real credentials or real-world targets are required.
 
 ## Security Metrics
 
-Opaque explores how deception can provide defenders with additional telemetry during an interaction.
+Opaque explores how deception can generate additional telemetry during an interaction.
 
 | Metric                  | Purpose                                          |
 | ----------------------- | ------------------------------------------------ |
-| **Fake Credentials**    | Number of decoy credentials interacted with      |
+| **Fake Credentials**    | Decoy credentials interacted with                |
 | **Attack Sessions**     | Currently tracked simulated sessions             |
 | **Generated Data**      | Data generated inside the controlled environment |
 | **Attacker Time**       | Estimated time spent interacting with decoys     |
 | **Deception Score**     | Simulated measure of deception effectiveness     |
 | **Kill Chain Timeline** | Sequence of observed attack events               |
 
-> Metrics are intended for controlled demonstrations and should not be interpreted as production-grade security measurements.
+> These metrics are intended for controlled demonstrations and should not be interpreted as production-grade security measurements.
 
 ---
 
@@ -257,7 +256,7 @@ python mock_stealer.py
 
 Screenshots and demonstrations will be added as the dashboard evolves.
 
-Recommended showcase captures:
+Recommended captures:
 
 * Dashboard overview
 * Active attack session
@@ -314,7 +313,7 @@ Learn from the behavior.
 
 ## ⚠️ Responsible Use
 
-Opaque is intended strictly for:
+Opaque is intended for:
 
 * Cybersecurity education
 * Defensive security research
@@ -333,12 +332,6 @@ Do not use the software against systems, accounts, networks, or data that you do
 Contributions, ideas, and improvements are welcome.
 
 If you find a bug or have an idea for improving the deception model, feel free to open an issue or submit a pull request.
-
----
-
-## License
-
-This project is licensed under the **MIT License**.
 
 ---
 
