@@ -1,348 +1,83 @@
 <div align="center">
 
-# 🛡️ Opaque
+# Opaque
 
-### Active Deception & Incident Response Console
+An active cyber deception console that hands attackers fake assets, wastes their time in a tarpit, and streams everything to a live dashboard.
 
-**Detect. Observe. Distract.**
-
-A cybersecurity research and educational platform using **deception assets, simulated attack activity, and real-time visualization** to demonstrate how defenders can detect, observe, and study malicious behavior.
-
-<br>
-
-[![Python](https://img.shields.io/badge/Python-111111?style=flat-square\&logo=python\&logoColor=white)](https://www.python.org/)
-[![React](https://img.shields.io/badge/React-111111?style=flat-square\&logo=react\&logoColor=white)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/Vite-111111?style=flat-square\&logo=vite\&logoColor=white)](https://vite.dev/)
-[![Cybersecurity](https://img.shields.io/badge/Cybersecurity-111111?style=flat-square\&logo=hackthebox\&logoColor=white)](https://github.com/Cran7ax/opaque-deception-system)
+`Python` · `React` · `Vite` · `Cyber Deception`
 
 </div>
 
 ---
 
-## Overview
+Most security tools stop at blocking traffic. Opaque plays with a different idea: give an attacker something believable to touch, drag them into a controlled tarpit, and turn their own actions into telemetry.
 
-Traditional security systems focus heavily on **blocking and detecting** attackers.
+It bundles decoy assets, a Python tarpit backend, a safe mock stealer to simulate attacks locally, and a React dashboard to watch sessions unfold in real time. Built for security research, demos, and testing how deception holds up in practice.
 
-Opaque explores a different defensive approach:
+### What it does
 
-> **Give an attacker something believable to interact with, observe the interaction, and turn that activity into useful defensive telemetry.**
+- **Decoy assets:** Fake credentials and files stored under `decoys/` to pull attention away from real resources.
+- **Tarpit engine:** `tarpit_server.py` keeps simulated sessions busy with fabricated responses while recording every interaction.
+- **Safe attack simulation:** `mock_stealer.py` walks through recon, decoy discovery, credential grabs, and simulated exfiltration locally—no real credentials or external targets involved.
+- **Incident console:** A React dashboard tracking active sessions, kill-chain timelines, touched decoys, estimated time wasted, and a simulated deception score.
 
-Opaque creates a controlled environment containing **decoy credentials, fake assets, simulated attacker activity, and a monitoring dashboard**.
+### Run it locally
 
-The project is built for cybersecurity education, experimentation, research, and hackathon demonstrations.
-
----
-
-## How It Works
-
-```text
-                    ┌─────────────────────┐
-                    │   Simulated Attacker│
-                    └──────────┬──────────┘
-                               │
-                               ▼
-                    ┌─────────────────────┐
-                    │     Decoy Assets    │
-                    │ Credentials / Files │
-                    └──────────┬──────────┘
-                               │
-                               ▼
-                    ┌─────────────────────┐
-                    │    Tarpit Engine    │
-                    │  Observe & Distract │
-                    └──────────┬──────────┘
-                               │
-                    ┌──────────┴──────────┐
-                    ▼                     ▼
-          ┌─────────────────┐   ┌─────────────────┐
-          │  Attack Events  │   │ Session Metrics │
-          └────────┬────────┘   └────────┬────────┘
-                   │                     │
-                   └──────────┬──────────┘
-                              ▼
-                    ┌─────────────────────┐
-                    │   Opaque Dashboard  │
-                    │                     │
-                    │ Events • Sessions   │
-                    │ Metrics • Timeline  │
-                    └─────────────────────┘
-```
-
----
-
-## Core Features
-
-### 🎭 Active Deception
-
-* Decoy credentials and assets
-* Simulated attacker interactions
-* Controlled fake environments
-* Attacker session tracking
-* Deception-oriented monitoring
-
-### 📡 Incident Monitoring
-
-* Attack event visualization
-* Activity timeline
-* Active session tracking
-* Session summaries
-* Security event metrics
-
-### 🕸️ Tarpit Engine
-
-The tarpit component creates a controlled environment designed to keep simulated attacker activity engaged with **fake assets** rather than real resources.
-
-It demonstrates:
-
-* Fake credentials
-* Decoy files
-* Simulated attacker workflows
-* Interaction tracking
-* Attacker time-wasting techniques
-
-### 📊 Security Dashboard
-
-The React dashboard provides a centralized view of simulated activity, including:
-
-* Active sessions
-* Attack events
-* Deception activity
-* Timeline visualization
-* Session statistics
-* Security metrics
-
----
-
-## Architecture
-
-```text
-opaque-deception-system/
-│
-├── decoys/
-│   └── Simulated deception assets
-│
-├── App.jsx
-│   └── Dashboard interface
-│
-├── main.jsx
-│   └── React entry point
-│
-├── mock_stealer.py
-│   └── Safe simulated attacker
-│
-├── tarpit_server.py
-│   └── Tarpit / deception backend
-│
-├── index.html
-├── package.json
-├── vite.config.js
-└── README.md
-```
-
----
-
-## Attack Simulation
-
-Opaque includes a **safe mock attacker** for controlled demonstrations.
-
-The simulated workflow follows a simplified attack path:
-
-```text
-Reconnaissance
-      │
-      ▼
-Decoy Discovery
-      │
-      ▼
-Credential Interaction
-      │
-      ▼
-Simulated Exfiltration
-      │
-      ▼
-Tarpit Engagement
-      │
-      ▼
-Activity Recorded
-      │
-      ▼
-Dashboard Visualization
-```
-
-No real credentials or real-world targets are required.
-
----
-
-## Security Metrics
-
-Opaque explores how deception can generate additional telemetry during an interaction.
-
-| Metric                  | Purpose                                          |
-| ----------------------- | ------------------------------------------------ |
-| **Fake Credentials**    | Decoy credentials interacted with                |
-| **Attack Sessions**     | Currently tracked simulated sessions             |
-| **Generated Data**      | Data generated inside the controlled environment |
-| **Attacker Time**       | Estimated time spent interacting with decoys     |
-| **Deception Score**     | Simulated measure of deception effectiveness     |
-| **Kill Chain Timeline** | Sequence of observed attack events               |
-
-> These metrics are intended for controlled demonstrations and should not be interpreted as production-grade security measurements.
-
----
-
-## Tech Stack
-
-### Frontend
-
-`React` · `Vite` · `JavaScript`
-
-### Backend & Simulation
-
-`Python` · `Tarpit Engine` · `Mock Attack Simulation`
-
-### Security Concepts
-
-`Cyber Deception` · `Decoy Assets` · `Tarpits` · `Incident Monitoring` · `Attack Telemetry`
-
----
-
-## Getting Started
-
-### Requirements
-
-* Node.js
-* npm
-* Python 3.x
-* Git
-
-### Clone
+Requires Node.js, npm, and Python 3.
 
 ```bash
-git clone https://github.com/Cran7ax/opaque-deception-system.git
+git clone [https://github.com/Cran7ax/opaque-deception-system.git](https://github.com/Cran7ax/opaque-deception-system.git)
 cd opaque-deception-system
-```
 
-### Install dependencies
-
-```bash
 npm install
-```
-
-### Start the frontend
-
-```bash
 npm run dev
 ```
 
-### Start the backend
-
-In another terminal:
+In two separate terminals, spin up the tarpit backend and the simulated attacker:
 
 ```bash
 python tarpit_server.py
 ```
 
-### Run the mock attacker
-
 ```bash
 python mock_stealer.py
 ```
 
-> The execution flow may change as the project evolves.
-
----
-
-## Screenshots
-
-Screenshots and demonstrations will be added as the dashboard evolves.
-
-Recommended captures:
-
-* Dashboard overview
-* Active attack session
-* Deception metrics
-* Attack timeline
-* Decoy interaction
-* Tarpit activity
-
----
-
-## Roadmap
-
-### Completed
-
-* [x] Interactive deception dashboard
-* [x] Decoy asset system
-* [x] Mock attacker simulation
-* [x] Tarpit simulation
-* [x] Attack activity visualization
-* [x] Session monitoring
-
-### Planned
-
-* [ ] Threat intelligence integration
-* [ ] Advanced attack analytics
-* [ ] Improved deception scoring
-* [ ] Multi-session visualization
-* [ ] Persistent event storage
-* [ ] Docker deployment
-* [ ] Improved incident investigation workflow
-* [ ] Expanded decoy asset library
-
----
-
-## Why Opaque?
-
-The goal isn't to build another antivirus.
-
-Opaque explores a different defensive philosophy:
+<details>
+<summary><strong>Files, tracked metrics & scope</strong></summary>
 
 ```text
-Don't just block the attacker.
-
-Give them something to interact with.
-
-Observe the interaction.
-
-Waste their time.
-
-Learn from the behavior.
+opaque-deception-system/
+├── decoys/             # fake credentials & deception files
+├── tarpit_server.py    # tarpit backend & event logger
+├── mock_stealer.py     # safe local attacker simulator
+├── App.jsx             # React incident response dashboard
+├── main.jsx            # React entry point
+├── index.html          # app shell
+└── vite.config.js      # Vite config
 ```
 
----
+| Metric | What it tracks |
+|---|---|
+| Fake Credentials | Decoy credentials touched during a session |
+| Attack Sessions | Active simulated sessions |
+| Generated Data | Fabricated payload volume served inside the tarpit |
+| Attacker Time | Estimated time spent interacting with decoys |
+| Deception Score | Simulated score for deception effectiveness |
+| Kill Chain Timeline | Ordered sequence of observed attack events |
 
-## ⚠️ Responsible Use
+*Note: Built strictly for controlled education, research, and local demos. All telemetry is simulated—don't point deception or attack tooling at systems you don't own or have permission to test.*
 
-Opaque is intended for:
+</details>
 
-* Cybersecurity education
-* Defensive security research
-* Controlled demonstrations
-* Hackathons
-* Security experimentation
+### Still on the list
 
-The project uses **simulated attackers, fake credentials, and controlled decoy assets**.
-
-Do not use the software against systems, accounts, networks, or data that you do not own or have explicit authorization to test.
-
----
-
-## Contributing
-
-Contributions, ideas, and improvements are welcome.
-
-If you find a bug or have an idea for improving the deception model, feel free to open an issue or submit a pull request.
+- Persistent event storage and Docker deployment
+- Multi-session dashboard views and a bigger decoy library
+- Threat intel hooks and sharper deception scoring 👀
 
 ---
 
 <div align="center">
-
-### Opaque
-
-*Turning attacker attention into defensive telemetry.*
-
-Built by **[Dev Parmar](https://github.com/Cran7ax)**
-
-[GitHub](https://github.com/Cran7ax) · [Portfolio](https://devparmar.vercel.app)
-
+  <sub>Built by Dev Parmar · Turning attacker curiosity into telemetry (and wasting their time on purpose 🥀)</sub>
 </div>
